@@ -17,13 +17,20 @@
     a.addEventListener('click', function () { document.getElementById('menu').classList.remove('open'); });
   });
 
-  // Videos: si el archivo aún no existe, mostrar aviso
-  document.querySelectorAll('[data-video]').forEach(function (box) {
-    var src = box.querySelector('source');
-    var video = box.querySelector('video');
-    if (!src || !video) return;
-    var fail = function () { box.classList.add('nofile'); video.removeAttribute('controls'); };
-    src.addEventListener('error', fail);
-    video.addEventListener('error', fail);
-  });
+  // Simulador ilustrativo (supuesto hipotético: inhibición hasta un tope del 40 %)
+  var m = document.getElementById('sim-m'), d = document.getElementById('sim-d');
+  if (m && d) {
+    var upd = function () {
+      var g = +m.value, dose = +d.value, p = Math.min(0.4, dose / 1500 * 0.4), b = g * p;
+      document.getElementById('sim-dv').textContent = dose;
+      document.getElementById('sim-o1').textContent = b.toFixed(1).replace('.', ',');
+      document.getElementById('sim-o2').textContent = Math.round(b * 4);
+      document.getElementById('sim-o3').textContent = Math.round(p * 100) + ' %';
+      document.getElementById('sim-b1').style.width = (100 - p * 100) + '%';
+      document.getElementById('sim-b2').style.width = (p * 100) + '%';
+    };
+    m.addEventListener('change', upd);
+    d.addEventListener('input', upd);
+    upd();
+  }
 })();

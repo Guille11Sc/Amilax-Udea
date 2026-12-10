@@ -64,7 +64,7 @@
 <section id="idea">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">6</span>De la idea al proyecto empresarial</span>
+      <span class="eyebrow"><span class="num">1</span>De la idea al proyecto empresarial</span>
       <h2>Una enzima, un grano y una oportunidad</h2>
       <p class="lead">La idea nació en clase al conectar salud, alimentos, ciencia y naturaleza con la biotecnología aplicada. Así se convierte conocimiento científico en una solución comercial viable.</p>
     </div>
@@ -98,7 +98,7 @@
 <section id="mercado" style="background:#fff">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">7</span>Mercado objetivo</span>
+      <span class="eyebrow"><span class="num">2</span>Mercado objetivo</span>
       <h2>Adultos urbanos que quieren comer sin renunciar a lo suyo</h2>
       <p class="lead">Nuestro cliente principal vive en la ciudad, tiene entre 25 y 55 años y una dieta rica en arroz, papa, arepa y pan. Empezamos por Medellín y el Valle de Aburrá.</p>
     </div>
@@ -131,7 +131,7 @@
 <section id="competencia">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">8</span>Análisis de la competencia</span>
+      <span class="eyebrow"><span class="num">3</span>Análisis de la competencia</span>
       <h2>Importados caros y con mezclas. AmilaX es local y puro.</h2>
       <p class="lead">Revisamos fichas técnicas y precios de los principales competidores con extracto de frijol blanco disponibles en Colombia (consulta del 20 de octubre y noviembre de 2026).</p>
     </div>
@@ -161,7 +161,7 @@
 <section id="canvas" style="background:#fff">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">9</span>Modelo Canvas</span>
+      <span class="eyebrow"><span class="num">4</span>Modelo Canvas</span>
       <h2>El negocio en nueve bloques</h2>
       <p class="lead">Versión resumida del modelo de negocio de AmilaX, con los puntos clave de cada bloque.</p>
     </div>
@@ -183,7 +183,7 @@
 <section id="prototipo">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">10</span>Prototipo conceptual</span>
+      <span class="eyebrow"><span class="num">5</span>Prototipo conceptual</span>
       <h2>Así funciona AmilaX</h2>
       <p class="lead">Prototipo de media fidelidad: frasco farmacéutico opaco, cápsulas vegetales gastrorresistentes de 500 mg y dos videos explicativos.</p>
     </div>
@@ -252,6 +252,34 @@
       <p class="cite" style="margin-top:10px">Esquema ilustrativo. Fuentes: Peddio et al. (2022); Barrett &amp; Udani (2011); Neil et al. (2019).</p>
     </div>
 
+        <div class="sim reveal" id="simulador">
+      <h3>Simulador ilustrativo</h3>
+      <p class="sim-lead">Elige una comida rica en almidón y una dosis de extracto para ver, de forma aproximada, cuánto almidón podría quedar sin digerir. Es una demostración con supuestos hipotéticos, no un resultado clínico.</p>
+      <div class="sim-grid">
+        <div class="sim-ctrl">
+          <label for="sim-m">Tu comida rica en almidón</label>
+          <select id="sim-m">
+            <option value="56">Plato de arroz (200 g cocido)</option>
+            <option value="60">Plato de pasta (200 g cocida)</option>
+            <option value="28">2 rebanadas de pan</option>
+            <option value="25">1 arepa mediana</option>
+            <option value="35">1 papa grande cocida</option>
+          </select>
+          <label for="sim-d">Dosis: <span id="sim-dv">1000</span> mg de extracto <small>(2 cápsulas de AmilaX = 1000 mg)</small></label>
+          <input id="sim-d" type="range" min="250" max="1500" step="250" value="1000">
+          <div class="sim-bar-label">Almidón digerido vs. bloqueado</div>
+          <div class="sim-bar" role="img" aria-label="Proporción de almidón digerido y bloqueado"><i id="sim-b1" class="dg"></i><i id="sim-b2" class="bl"></i></div>
+          <div class="sim-key"><span><i class="dg"></i>Digerido</span><span><i class="bl"></i>Bloqueado</span></div>
+        </div>
+        <div class="sim-out">
+          <div class="sim-card"><div class="n" id="sim-o1">0</div><span>g de almidón bloqueado</span></div>
+          <div class="sim-card"><div class="n" id="sim-o2">0</div><span>kcal menos absorbidas</span></div>
+          <div class="sim-card"><div class="n" id="sim-o3">0 %</div><span>reducción estimada</span></div>
+        </div>
+      </div>
+      <p class="cite">Supuesto hipotético para demostración: la inhibición crece con la dosis hasta un tope del 40 %. Valores por validar con ensayos in vitro (actividad enzimática) y estudios clínicos. Se usan 4 kcal por gramo de almidón.</p>
+    </div>
+
     <h3 style="margin:60px 0 6px;font-size:1.6rem" class="reveal">Ruta tecnológica en 8 pasos</h3>
     <div class="steps">
       <div class="step reveal"><i>1</i><h4>Selección del frijol</h4><p>Caracterizar variedades y elegir la de mayor actividad inhibitoria.</p></div>
@@ -263,23 +291,23 @@
       <div class="step reveal"><i>7</i><h4>Formulación</h4><p>Mezcla con excipientes compatibles y encapsulación.</p></div>
       <div class="step reveal"><i>8</i><h4>Calidad y estabilidad</h4><p>Potencia, humedad, microbiología, uniformidad y conservación.</p></div>
     </div>
+  </div>
+</section>
 
-    <h3 style="margin:60px 0 0;font-size:1.6rem" class="reveal">Míralo en video</h3>
-    <div class="videos">
-      <div class="vid reveal" data-video>
-        <div class="screen">
-          <video controls preload="metadata" playsinline poster="assets/img/frasco.jpg"><source src="assets/video/amilax-explicativo-60s.mp4" type="video/mp4"></video>
-          <div class="soon"><div><b>Video explicativo</b>Se publicará aquí en cuanto el equipo cargue el archivo.</div></div>
-        </div>
-        <div class="meta"><h4>Video explicativo · 60 s</h4><p>Fundamento científico y tecnológico del proyecto. Generado con NotebookLM.</p></div>
+<!-- Video -->
+<section id="video" class="videosec">
+  <div class="wrap vgrid">
+    <div class="reveal">
+      <span class="eyebrow">Míralo en video</span>
+      <h2>AmilaX en un video</h2>
+      <p class="lead">El fundamento científico y la propuesta de AmilaX, explicados de forma rápida y visual.</p>
+      <p style="margin-top:22px"><a class="btn btn-primary" href="https://www.youtube.com/shorts/ZcqEzc3pnWU" target="_blank" rel="noopener">Ver en YouTube →</a></p>
+    </div>
+    <div class="reveal">
+      <div class="phone">
+        <iframe src="https://www.youtube.com/embed/ZcqEzc3pnWU" title="Video de AmilaX" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <div class="vid reveal" data-video>
-        <div class="screen">
-          <video controls preload="metadata" playsinline poster="assets/img/frasco.jpg"><source src="assets/video/amilax-promocional.mp4" type="video/mp4"></video>
-          <div class="soon"><div><b>Video promocional</b>Se publicará aquí en cuanto el equipo cargue el archivo.</div></div>
-        </div>
-        <div class="meta"><h4>Video promocional · 30–40 s</h4><p>Versión corta y dinámica para redes sociales. Generado con NotebookLM.</p></div>
-      </div>
+      <p class="yt-print">Video: https://www.youtube.com/shorts/ZcqEzc3pnWU</p>
     </div>
   </div>
 </section>
@@ -288,7 +316,7 @@
 <section id="equipo" style="background:#fff">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">11</span>Estructura organizacional y equipo</span>
+      <span class="eyebrow"><span class="num">6</span>Estructura organizacional y equipo</span>
       <h2>Cuatro microbiólogas, una misma idea</h2>
       <p class="lead">Somos un equipo de Microbiología y Bioanálisis de la Universidad de Antioquia. Cada integrante lidera un frente del proyecto.</p>
     </div>
@@ -331,7 +359,7 @@
 <section id="costos">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">12</span>Estructura de costos clave</span>
+      <span class="eyebrow"><span class="num">7</span>Estructura de costos clave</span>
       <h2>Un costo por frasco que nos deja margen</h2>
       <p class="lead">Estimación para un lote piloto de 100 frascos de 60 cápsulas (500 mg cada una).</p>
     </div>
@@ -355,12 +383,6 @@
           <div class="price"><small>Distribuidores · B2B</small><strong>$48.000</strong><span>Margen bruto 37,5 %</span></div>
           <div class="price b2c"><small>Público · B2C</small><strong>$65.000</strong><span>Margen bruto 53,8 %</span></div>
         </div>
-        <div class="other-costs">
-          <div class="oc"><b>I+D+i</b><span>Estandarización, estabilidad y estudios de seguridad <span class="tag-pending">por cuantificar</span></span></div>
-          <div class="oc"><b>Equipos</b><span>Liofilizador, encapsuladora, balanza, equipos de control de calidad <span class="tag-pending">por cuantificar</span></span></div>
-          <div class="oc"><b>Registro sanitario</b><span>Trámite ante el INVIMA como suplemento dietario <span class="tag-pending">por cuantificar</span></span></div>
-          <div class="oc"><b>Mercadeo</b><span>Marca, redes, video y alianzas de distribución <span class="tag-pending">por cuantificar</span></span></div>
-        </div>
       </div>
     </div>
   </div>
@@ -370,7 +392,7 @@
 <section id="apoyos" style="background:#fff">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">13</span>Entidades de apoyo y convocatorias</span>
+      <span class="eyebrow"><span class="num">8</span>Entidades de apoyo y convocatorias</span>
       <h2>Con quién queremos crecer</h2>
       <p class="lead">Estas son las entidades a las que aspiramos para incubar, financiar y escalar AmilaX. Aún no hay vínculos formales.</p>
     </div>
@@ -389,7 +411,7 @@
 <section id="condiciones">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">14</span>Condiciones para el éxito</span>
+      <span class="eyebrow"><span class="num">9</span>Condiciones para el éxito</span>
       <h2>Lo que necesitamos para llegar al mercado</h2>
     </div>
     <div class="cond">
@@ -416,34 +438,34 @@
 <section id="plan" style="background:#fff">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">15</span>Plan de trabajo a corto plazo</span>
-      <h2>Hoja de ruta de 12 meses</h2>
-      <p class="lead">Cronograma propuesto por el equipo a partir de las seis fases de validación del prototipo. <span class="tag-pending">Sujeto a financiación</span></p>
+      <span class="eyebrow"><span class="num">10</span>Plan de trabajo a corto plazo</span>
+      <h2>Hoja de ruta de 17 meses</h2>
+      <p class="lead">Cronograma propuesto por el equipo a partir de las seis fases de validación del prototipo. La primera etapa se amplía a 7 meses para estandarizar bien el principio activo, y las demás etapas arrancan después. <span class="tag-pending">Sujeto a financiación</span></p>
     </div>
     <div class="road reveal">
       <div class="rg">
         <div></div>
-        <div class="m">M1</div><div class="m">M2</div><div class="m">M3</div><div class="m">M4</div><div class="m">M5</div><div class="m">M6</div><div class="m">M7</div><div class="m">M8</div><div class="m">M9</div><div class="m">M10</div><div class="m">M11</div><div class="m">M12</div>
+        <div class="m">M1</div><div class="m">M2</div><div class="m">M3</div><div class="m">M4</div><div class="m">M5</div><div class="m">M6</div><div class="m">M7</div><div class="m">M8</div><div class="m">M9</div><div class="m">M10</div><div class="m">M11</div><div class="m">M12</div><div class="m">M13</div><div class="m">M14</div><div class="m">M15</div><div class="m">M16</div><div class="m">M17</div>
 
         <div class="lane" style="grid-row:2/6">I+D+i<small>Laboratorio</small></div>
-        <div class="bar rd" style="grid-row:2;grid-column:2/5">F1 · Estandarización</div>
-        <div class="bar rd" style="grid-row:3;grid-column:4/8">F2 · Proceso de fabricación</div>
-        <div class="bar rd" style="grid-row:4;grid-column:6/11">F3 · Calidad y estabilidad</div>
-        <div class="bar rd" style="grid-row:5;grid-column:9/14">F4 · Seguridad preclínica</div>
+        <div class="bar rd" style="grid-row:2;grid-column:2/9">F1 · Estandarización del principio activo</div>
+        <div class="bar rd" style="grid-row:3;grid-column:9/13">F2 · Proceso de fabricación</div>
+        <div class="bar rd" style="grid-row:4;grid-column:11/16">F3 · Calidad y estabilidad</div>
+        <div class="bar rd" style="grid-row:5;grid-column:14/19">F4 · Seguridad preclínica</div>
 
         <div class="lane" style="grid-row:6/8">Mercado<small>Clientes y canales</small></div>
-        <div class="bar mk" style="grid-row:6;grid-column:2/4">Encuesta piloto</div>
-        <div class="bar mk" style="grid-row:7;grid-column:5/11">Alianzas con productores y canales</div>
+        <div class="bar mk" style="grid-row:6;grid-column:2/4">Encuesta</div>
+        <div class="bar mk" style="grid-row:7;grid-column:10/16">Alianzas con productores y canales</div>
 
         <div class="lane" style="grid-row:8/10">Financiación<small>y regulación</small></div>
-        <div class="bar fn" style="grid-row:8;grid-column:2/6">Postulaciones a Parque E, Ruta N y Fondo Emprender</div>
-        <div class="bar fn" style="grid-row:9;grid-column:10/14">F5–F6 · Diseño clínico e INVIMA</div>
+        <div class="bar fn" style="grid-row:8;grid-column:2/6">Postulaciones a fondos</div>
+        <div class="bar fn" style="grid-row:9;grid-column:15/19">F5–F6 · Clínica e INVIMA</div>
       </div>
       <div class="milestones">
-        <div class="ms"><b>Mes 3</b>Principio activo estandarizado y primeros resultados de la encuesta.</div>
-        <div class="ms"><b>Mes 6</b>Proceso optimizado con lectinas por debajo de 700 HAU/g.</div>
-        <div class="ms"><b>Mes 9</b>Lote piloto con controles de calidad y estabilidad en marcha.</div>
-        <div class="ms"><b>Mes 12</b>Seguridad preclínica evaluada y expediente listo para el INVIMA.</div>
+        <div class="ms"><b>Mes 7</b>Principio activo estandarizado y resultados de la encuesta piloto.</div>
+        <div class="ms"><b>Mes 11</b>Proceso optimizado con lectinas por debajo de 700 HAU/g.</div>
+        <div class="ms"><b>Mes 14</b>Lote piloto con controles de calidad y estabilidad en marcha.</div>
+        <div class="ms"><b>Mes 17</b>Seguridad preclínica evaluada y expediente listo para el INVIMA.</div>
       </div>
     </div>
   </div>
@@ -453,7 +475,7 @@
 <section id="bibliografia">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow"><span class="num">16</span>Bibliografía selecta</span>
+      <span class="eyebrow"><span class="num">11</span>Bibliografía selecta</span>
       <h2>La ciencia que respalda a AmilaX</h2>
     </div>
     <div class="refs">

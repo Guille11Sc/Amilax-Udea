@@ -234,15 +234,43 @@ tr.us td:first-child{font-family:var(--font-display);font-size:1.15rem}
 
 /* ROADMAP */
 .road{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:var(--shadow);overflow-x:auto}
-.rg{min-width:900px;display:grid;grid-template-columns:150px repeat(12,1fr);gap:8px 0;align-items:center}
+.rg{min-width:1000px;display:grid;grid-template-columns:150px repeat(17,1fr);gap:8px 0;align-items:center}
 .rg .m{font-size:.72rem;font-weight:700;color:var(--muted);text-align:center;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .rg .lane{font-weight:800;font-size:.82rem;color:var(--purple-800);padding-right:10px}
 .rg .lane small{display:block;font-weight:600;color:var(--muted);font-size:.7rem}
-.rg .bar{height:36px;border-radius:99px;font-size:.72rem;font-weight:700;color:#fff;display:flex;align-items:center;padding:0 14px;white-space:nowrap;overflow:hidden;margin:3px 3px}
+.rg .bar{height:36px;border-radius:99px;font-size:.7rem;text-overflow:ellipsis;font-weight:700;color:#fff;display:flex;align-items:center;padding:0 14px;white-space:nowrap;overflow:hidden;margin:3px 3px}
 .bar.rd{background:var(--purple-700)}.bar.mk{background:var(--magenta)}.bar.fn{background:var(--orange);color:#3b1c00}
 .milestones{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
 .ms{background:var(--purple-50);border-radius:16px;padding:16px 18px;font-size:.86rem}
 .ms b{display:block;color:var(--purple-800);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+
+/* SIMULADOR */
+.sim{margin-top:60px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:36px;box-shadow:var(--shadow)}
+.sim-lead{color:var(--muted);margin:8px 0 24px;max-width:70ch}
+.sim-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}
+.sim label{display:block;font-weight:700;font-size:.9rem;color:var(--purple-800);margin:14px 0 8px}
+.sim label small{font-weight:600;color:var(--muted)}
+.sim select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--purple-50);color:var(--ink);font:inherit;font-size:1rem}
+.sim input[type=range]{width:100%;accent-color:var(--magenta)}
+.sim-bar-label{font-weight:700;font-size:.85rem;color:var(--purple-800);margin:20px 0 8px}
+.sim-bar{display:flex;height:30px;border-radius:99px;overflow:hidden;background:var(--purple-100)}
+.sim-bar i{display:block;height:100%;transition:width .3s}
+.sim-bar i.dg,.sim-key i.dg{background:var(--purple-700)}
+.sim-bar i.bl,.sim-key i.bl{background:var(--orange)}
+.sim-key{display:flex;gap:18px;font-size:.8rem;color:var(--muted);margin-top:8px}
+.sim-key i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.sim-out{display:grid;gap:12px}
+.sim-card{background:var(--purple-50);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;align-items:baseline;gap:14px}
+.sim-card .n{font-family:var(--font-display);font-size:2.2rem;font-weight:700;color:var(--purple-700);min-width:90px}
+.sim-card span{color:var(--muted);font-size:.92rem}
+.sim .cite{margin-top:20px}
+
+/* VIDEO */
+.videosec{background:linear-gradient(135deg,var(--purple-100),#fde6d0)}
+.vgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{width:min(330px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 40px 80px -30px rgba(59,16,102,.6),0 0 0 8px var(--purple-900)}
+.phone iframe{width:100%;height:100%;border:0;display:block}
+.yt-print{display:none;text-align:center;font-size:.85rem;color:var(--muted);margin-top:12px}
 
 /* BIBLIOGRAFIA */
 .refs{display:grid;gap:14px}
@@ -277,7 +305,7 @@ footer a:hover{color:var(--orange)}
   .cards3,.segments,.trend,.support{grid-template-columns:1fr}
   .team{grid-template-columns:repeat(2,1fr)}
   .steps,.cond,.milestones{grid-template-columns:repeat(2,1fr)}
-  .videos{grid-template-columns:1fr}
+  .vgrid,.sim-grid{grid-template-columns:1fr}
   .next{grid-template-columns:1fr}.next ol{grid-template-columns:1fr}
   .flow{grid-template-columns:1fr 1fr}
   .flow div{border-radius:0!important}.flow div::after{display:none}
@@ -300,6 +328,7 @@ footer a:hover{color:var(--orange)}
 
 /* PRINT / PDF */
 @media print{
+  .phone{display:none}.yt-print{display:block}
   .nav{position:static;backdrop-filter:none}
   .reveal{opacity:1!important;transform:none!important}
   .hero-art img,.hero-art .blob{animation:none}
